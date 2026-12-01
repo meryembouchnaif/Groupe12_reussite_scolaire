@@ -5,8 +5,6 @@ familial sur les notes (Student Performance Dataset, UCI).
 
 ## Livrables
 - [Notebook Jupyter](miniPj.ipynb)
-- [Compte rendu](Compte_rendu.pdf)
-- [Présentation PowerPoint](Facteurs%20de%20la%20r%C3%A9ussite%20scolaire.pptx)
 
 ## Données
 - [Mathématiques](student-mat.csv)
